@@ -1,0 +1,284 @@
+:root {
+  --bg: #1a0533;
+  --card: #2d1b5e;
+  --accent: #7c9de8;
+  --border: #4a3080;
+  --text: #ffffff;
+  --muted: #c4b5fd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', serif;
+  background: linear-gradient(to bottom, blueviolet, skyblue);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  width: 100%;
+}
+
+
+header {
+  background-color: var(--card);
+  text-align: center;
+  padding: 20px;
+  border-bottom: 2px solid var(--accent);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: var(--text);
+}
+
+header p {
+  color: var(--muted);
+}
+
+/* --- Navigation --- */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid var(--accent);
+  transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: var(--accent);
+  color: var(--bg);
+}
+
+main {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+section {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent);
+}
+
+section p {
+  color: var(--text);
+}
+
+/* --- About Section --- */
+#about > img {
+  width: 35%;
+  border-radius: 29px;
+  display: block;
+  margin: 10px auto;
+}
+
+blockquote {
+  border-left: 4px solid var(--accent);
+  padding: 10px 15px;
+  margin: 15px 0;
+  background-color: var(--bg);
+  color: var(--muted);
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 5px;
+  color: var(--accent);
+  font-size: 14px;
+}
+
+/* --- Skills Section --- */
+#skills ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0;
+}
+
+#skills ul li {
+  background-color: var(--bg);
+  border: 1px solid var(--accent);
+  color: var(--text);
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+/* --- Projects Section --- */
+#projects > img {
+  width: 80%;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.project {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.project h3 {
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+/* --- Education Section --- */
+#education > img {
+  width: 80%;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+#education ol {
+  padding-left: 20px;
+}
+
+#education ol li {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+/* --- Highlights Section --- */
+#highlights ul {
+  list-style: none;
+  padding: 0;
+}
+
+#highlights ul li {
+  background-color: var(--bg);
+  border-left: 3px solid var(--accent);
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  color: var(--text);
+}
+
+/* --- Contact Section --- */
+#contact p {
+  margin-bottom: 15px;
+}
+
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#contact label {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 8px 12px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 16px;
+  font-family: 'Times New Roman', serif;
+}
+
+/* --- Buttons --- */
+.btn {
+  padding: 8px 20px;
+  border: 2px solid var(--accent);
+  background-color: transparent;
+  color: var(--accent);
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 5px;
+  margin-right: 5px;
+}
+
+.btn:hover {
+  background-color: var(--accent);
+  color: var(--bg);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--bg);
+  border: 2px solid var(--accent);
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn-primary:hover {
+  background-color: #5b7fd4;
+  border-color: #5b7fd4;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--card);
+  border-top: 2px solid var(--accent);
+  color: var(--muted);
+}
+
+footer a {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  #about > img,
+  #projects > img,
+  #education > img {
+    width: 55%;
+  }
+}
